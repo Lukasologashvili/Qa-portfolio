@@ -14,4 +14,4 @@ Google Sheets, Google Docs, Chrome DevTools, GitHub
 
 ## Contact
 - LinkedIn: www.linkedin.com/in/luka-sologashvili-3016422a7
-- Email: lukasologashvili8@gmail.com
+- Email: lukasologashvili8@icloud.com
